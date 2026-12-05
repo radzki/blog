@@ -3,7 +3,7 @@ title: "RE://notes"
 description: "Notes from (reverse) engineering"
 author: "Gabriel Radzki"
 baseurl: "" # subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
+url: "https://notes.radzkitech.com" # the base hostname & protocol for your site
 
 # Build settings
 markdown: kramdown

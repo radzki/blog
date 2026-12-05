@@ -164,7 +164,27 @@ body {
 
 .main-nav {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: var(--space-lg);
+}
+
+.lang-switch {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.lang-switch a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  color: var(--accent-primary);
+}
+
+.lang-switch .current {
+  color: var(--accent-primary);
 }
 
 .nav-link {

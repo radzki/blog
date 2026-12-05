@@ -8,7 +8,7 @@ tags: [embedded, firmware, iot, reverse-engineering, frida, security]
 
 ## Introduction
 
-When I purchased a pair of Eoolii smart cameras (also sold under Closeli/Taismart brands), I didn't expect to spend months reverse engineering their entire communication stack. But when I figures the cameras were not ONVIF compatible, and the Chinese cloud servers started experiencing outages making the cameras become paperweights, I decided to take matters into my own hands.
+When I purchased a pair of Eoolii smart cameras (also sold under Closeli/Taismart brands), I didn't expect to spend months reverse engineering their entire communication stack. But when I figured the cameras were not ONVIF compatible, and the Chinese cloud servers started experiencing outages making the cameras become paperweights, I decided to take matters into my own hands.
 
 This post documents the complete journey of reverse engineering these cameras—from initial network reconnaissance to firmware extraction, mobile app analysis, protocol decryption, and ultimately building a fully local streaming solution that works without any cloud dependency.
 
@@ -603,7 +603,7 @@ You can find useful files, specially for setting up the stream locally and also 
 
 ## Future work
  
-While investigating the firmare, I could see some interesting strings such as the ones below, which suggests the camera might have RTSP support, after all. But I would need to figure out how to patch the function to enable it and reflash the firmware.
+While investigating the firmware, I could see some interesting strings such as the ones below, which suggests the camera might have RTSP support, after all. But I would need to figure out how to patch the function to enable it and reflash the firmware.
 ```
 └─$ strings 21cc00_app_xip_execute-in-place.bin | grep rtsp
 rtsp_thread_create[%s].

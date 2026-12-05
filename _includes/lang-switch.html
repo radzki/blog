@@ -1,0 +1,19 @@
+{%- comment -%} Links to the same page in every language that has it. {%- endcomment -%}
+<span class="lang-switch">
+  {%- for l in site.data.languages -%}
+    {%- assign url = nil -%}
+    {%- if page.collection -%}
+      {%- assign doc = site[l.collection] | where: "slug", page.slug | first -%}
+      {%- if doc -%}{%- assign url = doc.url -%}{%- endif -%}
+    {%- elsif page.ref -%}
+      {%- assign url = l[page.ref] -%}
+    {%- endif -%}
+    {%- unless url -%}{%- assign url = l.home -%}{%- endunless -%}
+    {%- unless forloop.first %} · {% endunless -%}
+    {%- if l.code == lang.code -%}
+      <span class="current" lang="{{ l.code }}">{{ l.short }}</span>
+    {%- else -%}
+      <a href="{{ url | relative_url }}" hreflang="{{ l.code }}" lang="{{ l.code }}" title="{{ l.name }}">{{ l.short }}</a>
+    {%- endif -%}
+  {%- endfor -%}
+</span>

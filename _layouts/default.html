@@ -50,9 +50,10 @@
         <span class="cursor">_</span>
       </a>
       <nav class="main-nav">
-        <a href="{{ lang.home | relative_url }}" class="nav-link">~/home</a>
-        <a href="{{ '/about' | relative_url }}" class="nav-link">~/about</a>
+        <a href="{{ lang.home | relative_url }}" class="nav-link">{{ lang.nav_home }}</a>
+        <a href="{{ lang.about | relative_url }}" class="nav-link">{{ lang.nav_about }}</a>
         <a href="{{ lang.feed | relative_url }}" class="nav-link">~/rss</a>
+        {% include lang-switch.html %}
       </nav>
     </div>
   </header>

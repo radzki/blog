@@ -367,7 +367,7 @@ Hallazgo clave: el DW01 se encarga de la protección de la batería, el MOSFET d
 
 ### Clonando las páginas de login
 
-Las páginas de login falsas tenían que ser convincentes. Cloné a mano el CSS esencial y quité lo que no hacía falta (creación de cuenta, recuperación de contraseña):
+Las páginas de login falsas tenían que ser convincentes. Cloné a mano el CSS esencial y quité lo que no hacía falta (creación de cuenta, recuperación de contraseña).
 
 El desafío: meter todo en el sistema de archivos de 1MB del NodeMCU, reservando 2MB para actualizaciones OTA.
 

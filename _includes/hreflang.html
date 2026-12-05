@@ -12,9 +12,9 @@
   {%- endfor -%}
   {%- endcapture -%}
   {%- if versions > 1 -%}{{ tags }}{%- endif -%}
-{%- elsif page.layout == "home" -%}
+{%- elsif page.ref -%}
   {%- for l in site.data.languages %}
-  <link rel="alternate" hreflang="{{ l.code }}" href="{{ l.home | absolute_url }}">
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ l[page.ref] | absolute_url }}">
   {%- endfor %}
-  <link rel="alternate" hreflang="x-default" href="{{ lang_original.home | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ lang_original[page.ref] | absolute_url }}">
 {%- endif %}

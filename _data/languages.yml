@@ -1,16 +1,26 @@
 # Site languages. The first entry is the original language of every post.
 # A translation lives in the language's collection under the SAME filename
 # slug as the original post, e.g. _pt/reviving-tocomsat-lite-hd2.md.
+# Pages with a `ref` front matter key (home, about) are linked across
+# languages through the field of the same name below (e.g. `about:`).
 - code: en
   collection: posts
   name: English
+  short: en
   home: /
+  about: /about/
   feed: /feed.xml
+  nav_home: "~/home"
+  nav_about: "~/about"
 - code: pt-BR
   collection: pt
   name: Português
+  short: pt
   home: /pt/
+  about: /pt/about/
   feed: /pt/feed.xml
+  nav_home: "~/inicio"
+  nav_about: "~/sobre"
   tagline: "Notas de engenharia (reversa)"
   also_label: "Também em"
   disclaimer: "Este post foi escrito originalmente em inglês e traduzido automaticamente."
@@ -18,8 +28,12 @@
 - code: es
   collection: es
   name: Español
+  short: es
   home: /es/
+  about: /es/about/
   feed: /es/feed.xml
+  nav_home: "~/inicio"
+  nav_about: "~/acerca"
   tagline: "Notas de ingeniería (inversa)"
   also_label: "También en"
   disclaimer: "Esta publicación fue escrita originalmente en inglés y traducida automáticamente."

@@ -367,7 +367,7 @@ Principal descoberta: o DW01 faz a proteção da bateria, o MOSFET duplo 8205S c
 
 ### Clonando as páginas de login
 
-As páginas de login falsas precisavam ser convincentes. Clonei na mão o CSS essencial e removi o que não era necessário (criação de conta, recuperação de senha):
+As páginas de login falsas precisavam ser convincentes. Clonei na mão o CSS essencial e removi o que não era necessário (criação de conta, recuperação de senha).
 
 O desafio: fazer tudo caber no sistema de arquivos de 1MB do NodeMCU, reservando 2MB para atualizações OTA.
 

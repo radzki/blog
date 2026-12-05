@@ -1,4 +1,5 @@
 ---
+ref: about
 layout: page
 title: About
 description: Who's behind this terminal
@@ -57,5 +58,5 @@ This blog is where I document my adventures: firmware mods for abandoned hardwar
 
 ---
 
-_Built with Jekyll. Source on [GitHub](https://github.com/radzki/blog). Powered by mass and stubborness._
+_Built with Jekyll. Source on [GitHub](https://github.com/radzki/blog). Powered by mass and stubbornness._
 

@@ -436,6 +436,6 @@ La "tasa de víctimas" del 30% en una muestra pequeña demuestra que esta amenaz
 
 ---
 
-_Este proyecto se desarrolló con fines educativos como parte de mi carrera de Ingeniería en Computación en la PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul), Brasil, en 2025. Siempre obtén la autorización correspondiente antes de hacer pruebas de seguridad._
+_Este proyecto se desarrolló con fines educativos como parte de mi carrera de Ingeniería en Computación en la PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul), Brasil, en 2021. Siempre obtén la autorización correspondiente antes de hacer pruebas de seguridad._
 
 Proyecto en GitHub: [https://github.com/radzki/SunPhish](https://github.com/radzki/SunPhish)

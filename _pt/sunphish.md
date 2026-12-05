@@ -436,6 +436,6 @@ A "taxa de vítimas" de 30% numa amostra pequena prova que essa ameaça é real 
 
 ---
 
-_Este projeto foi desenvolvido para fins educacionais como parte da minha graduação em Engenharia de Computação na PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul), Brasil, em 2025. Sempre obtenha a devida autorização antes de fazer testes de segurança._
+_Este projeto foi desenvolvido para fins educacionais como parte da minha graduação em Engenharia de Computação na PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul), Brasil, em 2021. Sempre obtenha a devida autorização antes de fazer testes de segurança._
 
 Projeto no GitHub: [https://github.com/radzki/SunPhish](https://github.com/radzki/SunPhish)

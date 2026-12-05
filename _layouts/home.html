@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
+{%- assign posts = site[lang.collection] | sort: "date" | reverse -%}
 
 <div class="home">
   <section class="hero">
@@ -12,7 +14,7 @@ layout: default
  ██║  ██║███████╗╚═╝ ██╔╝██╔╝   ██║ ╚████║╚██████╔╝   ██║   ███████╗███████║
  ╚═╝  ╚═╝╚══════╝    ╚═╝ ╚═╝    ╚═╝  ╚═══╝ ╚═════╝    ╚═╝   ╚══════╝╚══════╝
     </pre>
-    <p class="hero-tagline">{{ site.description }}</p>
+    <p class="hero-tagline">{{ lang.tagline | default: site.description }}</p>
   </section>
   
   <section class="posts-section">
@@ -21,7 +23,7 @@ layout: default
     </h2>
     
     <div class="posts-list">
-      {% for post in site.posts %}
+      {% for post in posts %}
       <article class="post-card">
         <div class="post-meta">
           <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
@@ -43,7 +45,7 @@ layout: default
       </article>
       {% endfor %}
       
-      {% if site.posts.size == 0 %}
+      {% if posts.size == 0 %}
       <div class="no-posts">
         <p><span class="prompt">$</span> ls -la ./posts</p>
         <p class="output">total 0</p>

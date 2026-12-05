@@ -1,5 +1,6 @@
+{%- include lang.html -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang.code }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,8 +21,11 @@
   <!-- SEO -->
   {% seo %}
   
+  <!-- Translations -->
+  {%- include hreflang.html %}
+
   <!-- Feed -->
-  {% feed_meta %}
+  {% if lang.code == lang_original.code %}{% feed_meta %}{% else %}<link type="application/atom+xml" rel="alternate" href="{{ lang.feed | absolute_url }}" title="{{ site.title }} ({{ lang.name }})" />{% endif %}
   
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-X7Y3ZFV82E"></script>
@@ -39,16 +43,16 @@
     
     <header class="site-header">
     <div class="container">
-      <a href="{{ '/' | relative_url }}" class="logo">
+      <a href="{{ lang.home | relative_url }}" class="logo">
         <span class="logo-bracket">[</span>
         <span class="logo-text">{{ site.title }}</span>
         <span class="logo-bracket">]</span>
         <span class="cursor">_</span>
       </a>
       <nav class="main-nav">
-        <a href="{{ '/' | relative_url }}" class="nav-link">~/home</a>
+        <a href="{{ lang.home | relative_url }}" class="nav-link">~/home</a>
         <a href="{{ '/about' | relative_url }}" class="nav-link">~/about</a>
-        <a href="{{ '/feed.xml' | relative_url }}" class="nav-link">~/rss</a>
+        <a href="{{ lang.feed | relative_url }}" class="nav-link">~/rss</a>
       </nav>
     </div>
   </header>

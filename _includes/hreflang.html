@@ -1,0 +1,20 @@
+{%- if page.collection -%}
+  {%- assign versions = 0 -%}
+  {%- capture tags -%}
+  {%- for l in site.data.languages -%}
+    {%- assign doc = site[l.collection] | where: "slug", page.slug | first -%}
+    {%- if doc -%}{%- assign versions = versions | plus: 1 %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ doc.url | absolute_url }}">
+      {%- if forloop.first %}
+  <link rel="alternate" hreflang="x-default" href="{{ doc.url | absolute_url }}">
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- endcapture -%}
+  {%- if versions > 1 -%}{{ tags }}{%- endif -%}
+{%- elsif page.layout == "home" -%}
+  {%- for l in site.data.languages %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ l.home | absolute_url }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ lang_original.home | absolute_url }}">
+{%- endif %}

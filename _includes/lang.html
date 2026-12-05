@@ -1,0 +1,4 @@
+{%- comment -%} Sets `lang` (current language entry) and `lang_original` (first entry). {%- endcomment -%}
+{%- assign lang_code = page.lang | default: site.lang | default: "en" -%}
+{%- assign lang = site.data.languages | where: "code", lang_code | first -%}
+{%- assign lang_original = site.data.languages | first -%}

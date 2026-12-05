@@ -2,6 +2,7 @@
 title: "RE://notes"
 description: "Notes from (reverse) engineering"
 author: "Gabriel Radzki"
+lang: en
 baseurl: "" # subpath of your site, e.g. /blog
 url: "https://notes.radzkitech.com" # the base hostname & protocol for your site
 
@@ -28,6 +29,26 @@ collections:
   posts:
     output: true
     permalink: /posts/:title/
+  # Translations: same filename slug as the original post (see _data/languages.yml)
+  pt:
+    output: true
+    permalink: /pt/posts/:title/
+  es:
+    output: true
+    permalink: /es/posts/:title/
+
+defaults:
+  - scope: { path: "", type: pt }
+    values: { layout: post, lang: pt-BR }
+  - scope: { path: "", type: es }
+    values: { layout: post, lang: es }
+
+feed:
+  collections:
+    pt:
+      path: /pt/feed.xml
+    es:
+      path: /es/feed.xml
 
 # Pagination (optional, requires jekyll-paginate)
 # paginate: 5

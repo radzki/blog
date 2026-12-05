@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
+{%- assign original = site[lang_original.collection] | where: "slug", page.slug | first -%}
 
 <article class="post">
   <header class="post-header">
@@ -10,6 +12,22 @@ layout: default
         <span class="output">{{ page.date | date: "%Y-%m-%d" }}</span>
       </span>
     </div>
+    {% if lang.code != lang_original.code and original %}
+    <p class="translation-note">
+      {{ lang.disclaimer }}
+      <a href="{{ original.url | relative_url }}" hreflang="{{ lang_original.code }}">{{ lang.original_label }}</a>
+    </p>
+    {% elsif lang.code == lang_original.code %}
+    {%- capture alternates -%}
+      {%- for l in site.data.languages offset:1 -%}
+        {%- assign doc = site[l.collection] | where: "slug", page.slug | first -%}
+        {%- if doc %} <a href="{{ doc.url | relative_url }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.name }}</a>{% endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {% if alternates != "" %}
+    <p class="translation-note"><span class="prompt">$</span> ls ./translations{{ alternates }}</p>
+    {% endif %}
+    {% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
     {% if page.description %}
     <p class="post-description">{{ page.description }}</p>
@@ -53,7 +71,7 @@ layout: default
       </a>
       {% endif %}
     </div>
-    <a href="{{ '/' | relative_url }}" class="back-home">
+    <a href="{{ lang.home | relative_url }}" class="back-home">
       <span class="prompt">$</span> cd ~/
     </a>
   </footer>

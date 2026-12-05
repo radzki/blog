@@ -341,6 +341,27 @@ body {
    Single Post
    ═══════════════════════════════════════════════════════════════════════════ */
 
+.translation-note {
+  margin-bottom: var(--space-md);
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.translation-note a {
+  color: var(--text-secondary);
+  margin-right: var(--space-sm);
+}
+
+.translation-note a:hover {
+  color: var(--accent-primary);
+}
+
+.translation-note .prompt {
+  font-style: normal;
+  color: var(--accent-primary);
+}
+
 .post-header {
   margin-bottom: var(--space-xl);
   padding-bottom: var(--space-lg);
